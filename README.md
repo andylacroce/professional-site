@@ -164,3 +164,7 @@ You can also open `out/index.html` directly from disk.
 ## Deployment
 
 Pushing to `main` triggers a Vercel deployment. Custom domain `andrewlacroce.com` is managed via Cloudflare with a CNAME pointing to Vercel's edge network.
+
+## License
+
+All rights reserved; see [LICENSE](LICENSE). The source is publicly viewable only.

@@ -16,6 +16,7 @@
     "test:e2e:update-snapshots": "playwright test --update-snapshots",
     "career:sync": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/career-sync.mjs",
     "career:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/career-sync.mjs --check",
+    "prepare": "git config core.hooksPath .githooks || echo skipping git hooks",
     "ci": "node scripts/run-ci.mjs"
   },
   "dependencies": {

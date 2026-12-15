@@ -2,6 +2,7 @@
   "name": "andrewlacroce-com",
   "version": "0.1.0",
   "private": true,
+  "license": "UNLICENSED",
   "scripts": {
     "dev": "cross-env NODE_OPTIONS=--no-deprecation next dev",
     "build": "cross-env NODE_OPTIONS=--no-deprecation next build && node scripts/fix-static-export-paths.mjs",

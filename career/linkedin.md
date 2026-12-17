@@ -20,12 +20,12 @@ I still build. I work hands-on with AI tools: I set the design, require tests, a
 I'm looking for technical program manager and engineering manager roles.
 ```
 
-## Experience > Senior Lead, Program Management at Kyndryl
+## Experience > Senior Lead Program Manager at Kyndryl
 
 Title:
 
 ```text
-Senior Lead, Program Management
+Senior Lead Program Manager
 ```
 
 Company: pick **Kyndryl** from the list

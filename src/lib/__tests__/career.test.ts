@@ -47,6 +47,11 @@ describe("validateCareer", () => {
     expect(validateCareer(bad).some((p) => p.includes("ends before it starts"))).toBe(true);
   });
 
+  it("spells out Senior in every job title", () => {
+    const titles = career.companies.flatMap((c) => c.positions.map((p) => p.title));
+    expect(titles.filter((t) => /\bSr\b/.test(t))).toEqual([]);
+  });
+
   it("flags forbidden titles", () => {
     const bad = clone();
     bad.companies[0].positions[0].title = "Lead Technical Project Manager";

@@ -85,12 +85,12 @@ Description:
 • Expanded scope to lead 3 Scrum teams (~15–20 engineers) supporting Comcast's customer service messaging platform, reduced custom workflow implementation time from 3 months to 1 month, and mentored and hired talent across remote teams.
 ```
 
-## Experience > Sr. Technical Project Manager at Comcast
+## Experience > Senior Technical Project Manager at Comcast
 
 Title:
 
 ```text
-Sr. Technical Project Manager
+Senior Technical Project Manager
 ```
 
 Company: pick **Comcast** from the list

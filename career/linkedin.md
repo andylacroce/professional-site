@@ -20,12 +20,12 @@ I still build. I work hands-on with AI tools: I set the design, require tests, a
 I'm looking for technical program manager and engineering manager roles.
 ```
 
-## Experience > Senior Lead - Program Management at Kyndryl
+## Experience > Senior Lead, Program Management at Kyndryl
 
 Title:
 
 ```text
-Senior Lead - Program Management
+Senior Lead, Program Management
 ```
 
 Company: pick **Kyndryl** from the list
@@ -128,12 +128,12 @@ Description:
 • Held overall project management responsibility for moving roughly 500 to 1,000 employees to ADP payroll, coordinating Payroll, HR, Legal, and outside providers across requirements, communications, and training.
 ```
 
-## Experience > Project Manager - Microsoft National Business Unit at Perficient
+## Experience > Project Manager at Perficient
 
 Title:
 
 ```text
-Project Manager - Microsoft National Business Unit
+Project Manager
 ```
 
 Company: pick **Perficient** from the list
@@ -145,7 +145,7 @@ Location: Chicago, IL | Location type: Remote
 Description:
 
 ```text
-• Managed SharePoint and Office 365 (now Microsoft 365) implementation projects for client organizations, delivered as a series of short, sequential engagements.
+• Managed SharePoint and Office 365 (now Microsoft 365) implementation projects for client organizations in the Microsoft National Business Unit, delivered as a series of short, sequential engagements.
 • Delivered an internal SharePoint knowledge portal for JLL in Chicago, the largest engagement at roughly six months, from requirements gathering through implementation and training, with regular on-site work.
 • Supported testing and acceptance of the portal, including building the prototype of the Selenium test framework used on the site.
 • Assessed risk, estimated effort, drafted statements of work, tracked project budgets, and managed client expectations across geographically dispersed delivery teams.

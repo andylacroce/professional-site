@@ -20,12 +20,12 @@ I still build. I work hands-on with AI tools: I set the design, require tests, a
 I'm looking for technical program manager and engineering manager roles.
 ```
 
-## Experience > Senior Lead, Program Management at Kyndryl
+## Experience > Senior Lead (Program Management) at Kyndryl
 
 Title:
 
 ```text
-Senior Lead, Program Management
+Senior Lead (Program Management)
 ```
 
 Company: pick **Kyndryl** from the list
@@ -128,12 +128,12 @@ Description:
 • Held overall project management responsibility for moving roughly 500 to 1,000 employees to ADP payroll, coordinating Payroll, HR, Legal, and outside providers across requirements, communications, and training.
 ```
 
-## Experience > Project Manager, Microsoft National Business Unit at Perficient
+## Experience > Project Manager (Microsoft National Business Unit) at Perficient
 
 Title:
 
 ```text
-Project Manager, Microsoft National Business Unit
+Project Manager (Microsoft National Business Unit)
 ```
 
 Company: pick **Perficient** from the list

@@ -60,8 +60,8 @@ Description:
 
 ```text
 • Directly managed two teams (Order Management and Item Master DevOps, ~6 engineers each) within a ~100-person engineering org; drove a replatforming effort from Ruby/Scala to Kotlin, reducing tech debt and improving platform scalability.
-• Reduced tech debt-driven support burden from 80% to 20% of team capacity, enabling sustained focus on feature development.
-• Inherited a team in chronic firefighting mode; stabilized operations within 3–6 months by providing air cover, enforcing severity-based SLAs, and transferring prioritization ownership back to the team.
+• Cut tech debt-driven support from 80% to 20% of team capacity through backlog prioritization, severity-based SLAs, triage coaching, and a directed monitoring rebuild that traced incidents to their owning systems.
+• Inherited a team in chronic firefighting mode; stabilized operations within 3–6 months by providing air cover and transferring prioritization ownership back to the team.
 ```
 
 ## Experience > Software Development Manager at Comcast
@@ -83,6 +83,7 @@ Description:
 ```text
 • Led a Scrum team within a 100+ microservice ecosystem and reduced customer-impacting errors by 50% in 3 months by tightening ownership, on-call practices, and incident review discipline.
 • Expanded scope to lead 3 Scrum teams (~15–20 engineers) supporting Comcast's customer service messaging platform, reduced custom workflow implementation time from 3 months to 1 month, and mentored and hired talent across remote teams.
+• Served as a rotation incident commander, formalized the process around coverage, communication, and escalation best practices, and reconfigured the ServiceNow module to automate escalation call chaining more effectively.
 ```
 
 ## Experience > Senior Technical Project Manager at Comcast

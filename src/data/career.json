@@ -36,7 +36,7 @@
           "end": "2023-08",
           "location": "Seattle, Washington",
           "bullets": [
-            "Directly managed two teams (Order Management and Item Master DevOps, ~6 engineers each) within a ~100-person engineering org; drove a replatforming effort from Ruby/Scala to Kotlin, reducing tech debt and improving platform scalability.",
+            "Directly managed two teams (Order Management and Item Master DevOps, ~6 engineers each) within a ~100-person engineering org; championed engineers' proposal to move from Ruby/Scala to Kotlin, leading to an org-wide decision to adopt it for scalability.",
             "Cut tech debt-driven support from 80% to 20% of team capacity through backlog prioritization, severity-based SLAs, triage coaching, and a directed monitoring rebuild that traced incidents to their owning systems.",
             "Inherited a team in chronic firefighting mode; stabilized operations within 3–6 months by providing air cover and transferring prioritization ownership back to the team."
           ],

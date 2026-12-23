@@ -82,8 +82,8 @@ Description:
 
 ```text
 • Led a Scrum team within a 100+ microservice ecosystem and reduced customer-impacting errors by 50% in 3 months by tightening ownership, on-call practices, and incident review discipline.
+• Served as a rotation incident commander, formalized its coverage, communication, and escalation process, and improved ServiceNow call chaining automation.
 • Expanded scope to lead 3 Scrum teams (~15–20 engineers) supporting Comcast's customer service messaging platform, reduced custom workflow implementation time from 3 months to 1 month, and mentored and hired talent across remote teams.
-• Served as a rotation incident commander, formalized the process around coverage, communication, and escalation best practices, and reconfigured the ServiceNow module to automate escalation call chaining more effectively.
 ```
 
 ## Experience > Senior Technical Project Manager at Comcast
